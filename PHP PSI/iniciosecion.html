@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>BookMora - Iniciar Sesión</title>
+    <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+    <div class="contenedor">
+        <div class="panel-izquierdo">
+            <div class="header-izq">
+                <img src="LOGO.png" alt="Logo" class="logo-izq">
+                <div class="links-izq">
+                    <a href="#" class="activo">Iniciar Sesión</a>
+                    <a href="registro.html">Regístrate</a>
+                </div>
+            </div>
+            <div class="libros-centro">
+                <img src="Captura de pantalla 2025-09-25 164705.png" alt="Libros" class="libros-grande">
+            </div>
+        </div>
+        <div class="panel-derecho">
+            <img src="LOGO.png" alt="loguito" class="logo-grande">
+
+            <h2>BookMora</h2>
+            <p>Donde Nacen las Historias</p>
+            <?php if ($mensaje) echo $mensaje; ?>
+            <form method="post" action="iniciarseccion.php">
+                <input type="email" name="correo" placeholder="Correo" required>
+                <input type="password" name="contrasena" placeholder="Contraseña" required>
+                <button type="submit">Iniciar Sesión</button>
+            </form>
+            <div class="abajo">
+                <p>¿No tienes cuenta? <a href="registro.html">Regístrate</a></p>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
